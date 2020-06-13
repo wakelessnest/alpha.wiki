@@ -7,5 +7,10 @@
 * Consulting and strategic development strategies for new business, brand, project, technical, socio-political, and clandestine operations designed for the rapidly evolving environment of a world that is transforming in every conceivable way.
 
 ### Core Principles
-* A free and open exchange of ideas, conclusions, results, and information is always beneficial to all.
-* Collaboration will always result in the best possible results in any activity.
+* Collectivism
+* Collaboration
+* Openness / Transparency
+* Knowledge of latest Technology and Mastery of those deemed most relevant to creative endeavours and generally important to progress overall
+* Committed to aesthetic excellence at all times
+* The OpenSource software movement
+* Promotion of and participation in "the revolution"
