@@ -1,1 +1,1 @@
-* ****Clishmaclaver: gossip
+* Clishmaclaver: gossip
