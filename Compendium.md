@@ -6,3 +6,6 @@
 * Deedy: industrious; active; earnest; serious.
 * Famulus: a private secretary or attendant, especially of a scholar or a magician.
 * Wakerife: Alert or watchful.
+* Pleonasm: the use of more words than are necessary to express an idea; redundancy.
+
+
