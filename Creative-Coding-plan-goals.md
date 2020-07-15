@@ -1,5 +1,6 @@
 ## p5js
-find tutorial/book and work on it every day
+p5.js/learn
+
 build logo animation
 
 ## blender
