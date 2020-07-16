@@ -16,3 +16,11 @@
 * * 3D printing
 * * Environments
 * Hybrid: digital/traditional
+### Language
+* Natural 
+** Alphabet
+** syntax
+** grammars
+** terminology
+*** phrasing
+**** statements
