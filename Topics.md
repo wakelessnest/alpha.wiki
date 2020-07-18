@@ -17,10 +17,21 @@
 * * Environments
 * Hybrid: digital/traditional
 ### Language
-* Natural 
+* Elements
+** Characters
+** Symbols
+** Glyphs
+** Utterances
 ** Alphabet
 ** syntax
 ** grammars
 ** terminology
 *** phrasing
-**** statements
+**** statement
+***** paragraph
+****** section
+
+
+
+
+
