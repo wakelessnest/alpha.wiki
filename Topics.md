@@ -26,10 +26,26 @@
 ** syntax
 ** grammars
 ** terminology
+** usage
 *** phrasing
 **** statement
-***** paragraph
-****** section
+**** paragraph
+**** section
+**** chapter
+**** article
+**** book
+**** function
+**** class
+**** application
+**** script
+* natural languages
+** linguistics
+* software languages
+** computational linguistics
+** language design
+** domain specific languages
+### 
+
 
 
 
