@@ -18,32 +18,33 @@
 * Hybrid: digital/traditional
 ### Language
 * Elements
-** Characters
-** Symbols
-** Glyphs
-** Utterances
-** Alphabet
-** syntax
-** grammars
-** terminology
-** usage
-*** phrasing
-**** statement
-**** paragraph
-**** section
-**** chapter
-**** article
-**** book
-**** function
-**** class
-**** application
-**** script
+* * Characters
+* * Symbols
+* * Glyphs
+* * Utterances
+* * Alphabet
+* * syntax
+* * grammars
+* * terminology
+* * usage
+* * * phrasing
+* * * composition
+* * * * statement
+* * * * paragraph
+* * * * section
+* * * * chapter
+* * * * article
+* * * * book
+* * * * function
+* * * * class
+* * * * application
+* * * * script
 * natural languages
-** linguistics
+* * linguistics
 * software languages
-** computational linguistics
-** language design
-** domain specific languages
+* * computational linguistics
+* * language design
+* * domain specific languages
 ### 
 
 
