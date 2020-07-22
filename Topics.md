@@ -9,7 +9,7 @@
 * Creative Coding
 * * Algorithmic composition
 * * 3D modeling
-* * Interaction design
+* * Interaction design6
 * * Animation
 * * Vector drawing
 * * Pixel painting
