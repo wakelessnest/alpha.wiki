@@ -45,7 +45,12 @@
 * * computational linguistics
 * * language design
 * * domain specific languages
-### 
+### collectivism
+### revolution
+### technology
+### innovation
+### invention
+### fabrication
 
 
 
